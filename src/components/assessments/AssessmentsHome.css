@@ -1,0 +1,18 @@
+.assessments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.assessments-create-btn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  min-height: auto;
+  line-height: 1.2;
+}
+
+.empty-assessments {
+  text-align: center;
+  color: #666;
+}
