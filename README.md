@@ -284,17 +284,7 @@ npm run test:coverage
 - Update documentation as needed
 - Ensure responsive design compliance
 
-## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **React Team**: For the amazing framework
-- **GSAP**: For smooth animations
-- **FontAwesome**: For comprehensive icons
-- **MSW Team**: For excellent API mocking
-- **Dexie.js**: For IndexedDB made simple
 
 ## 🔧 Technical Implementation Details
 
@@ -432,5 +422,6 @@ npm run build && npx serve -s build
 ```
 
 ---
+
 
 **TalentFlow** - Streamlining hiring, one candidate at a time. 🚀
